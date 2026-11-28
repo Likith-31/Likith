@@ -1,2 +1,2 @@
-# Likith
-THIS IS A PYTHON CODE BASED REPOSITORY
+Stocks!
+this is an effective way to track current stocks and invest
